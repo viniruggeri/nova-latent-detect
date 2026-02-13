@@ -1,0 +1,11 @@
+__pycache/
+*.pyc
+mypy_cache/
+__pycache__/
+
+# Ignorar arquivos de configuração do VSCode
+.vscode/
+
+.venv/
+env/
+reference_db/
